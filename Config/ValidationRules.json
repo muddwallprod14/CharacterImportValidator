@@ -1,0 +1,41 @@
+{
+	"enforce_naming": true,
+	"naming_prefix": "SK_",
+
+	"skeleton_template": {
+		"root": "",
+		"pelvis": "root",
+		"spine_01": "pelvis",
+		"spine_02": "spine_01",
+		"spine_03": "spine_02",
+		"neck_01": "spine_03",
+		"head": "neck_01",
+		"clavicle_l": "spine_03",
+		"upperarm_l": "clavicle_l",
+		"lowerarm_l": "upperarm_l",
+		"hand_l": "lowerarm_l",
+		"clavicle_r": "spine_03",
+		"upperarm_r": "clavicle_r",
+		"lowerarm_r": "upperarm_r",
+		"hand_r": "lowerarm_r",
+		"thigh_l": "pelvis",
+		"calf_l": "thigh_l",
+		"foot_l": "calf_l",
+		"thigh_r": "pelvis",
+		"calf_r": "thigh_r",
+		"foot_r": "calf_r"
+	},
+
+	"min_lod_count": 3,
+	"max_vertices_per_lod": [65000, 32000, 16000],
+
+	"max_material_slots": 4,
+	"required_slot_names": ["Body", "Head"],
+
+	"max_texture_size": 2048,
+	"enforce_normalmap_bc5": true,
+	"enforce_diffuse_bc7": true,
+
+	"require_physics_asset": true,
+	"required_physics_bones": ["pelvis", "spine_03", "head", "upperarm_l", "upperarm_r", "thigh_l", "thigh_r"]
+}

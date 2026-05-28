@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Character Import Validator",
+	"Description": "Validates SkeletalMesh imports against studio rules — skeleton hierarchy, naming, LODs, materials, textures, and physics assets.",
+	"Category": "Pipeline",
+	"CreatedBy": "Mark Gross",
+	"CreatedByURL": "https://cmptr.co",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "CharacterImportValidator",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
